@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>10.11 Creative Platform · Фотостудия в Тюмени</title>
+<meta name="description" content="Большой зал, малый зал и циклорама, дневной и импульсный свет.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="10.11 Creative Platform · Фотостудия в Тюмени">
+<meta property="og:title" content="10.11 Creative Platform · Фотостудия в Тюмени">
+<meta property="og:description" content="Большой зал, малый зал и циклорама, дневной и импульсный свет.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="robots" content="noindex,nofollow">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/photo-1.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23665451'/%3E%3Crect x='6' y='10' width='20' height='15' rx='3' fill='none' stroke='white' stroke-width='2'/%3E%3Ccircle cx='16' cy='17' r='4' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"10.11 Creative Platform","description":"Большой зал, малый зал и циклорама, дневной и импульсный свет.","telephone":"+7 (912) 921-10-11","sameAs":["https://vk.ru/studio1011","https://yandex.ru/maps/org/10_11_creative_platform/110687184664/"]}</script>
+<style>
+  /* ---- тема: шесть цветов, два шрифта (палитра А «Мел + лайм») ---------- */
+  .v-page {
+    --v-canvas: #f4f3f1; --v-surface: #ffffff;
+    --v-ink: #292a29; --v-ink-soft: #66625e;
+    --v-accent: #665451; --v-accent-ink: #ffffff;
+    --v-accent-deep: #51413e;           /* мелкий акцентный текст: цены, шаги, лейблы */
+    --v-font-display: "Unbounded", "Arial Black", system-ui, sans-serif;
+    --v-font-text: "Onest", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 30 40 30;
+    --v-radius: 18px;
+    --v-display-weight: 600;
+    --v-section: clamp(2.5rem, 5.5vw, 4.75rem);
+    --v-track-tight: -0.02em;
+    /* полупрозрачные подложки считаем от палитры, чтобы смена палитры была одной правкой */
+    --v-canvas-88: color-mix(in oklab, var(--v-canvas) 88%, transparent);
+    --v-accent-14: color-mix(in oklab, var(--v-accent) 14%, transparent);
+    --v-accent-32: color-mix(in oklab, var(--v-accent) 32%, transparent);
+    --v-surface-tint: color-mix(in oklab, var(--v-surface) 86%, var(--v-accent));
+  }
+  html, body { background: #f4f3f1; }
+  .v-page .v-display { line-height: 1.04; }
+  .v-page .v-display--xl { line-height: 1.02; }
+  .v-page .v-lede { font-weight: 400; }
+  .v-page .v-label { font-weight: 600; }
+  .v-page .v-btn { font-size: var(--v-t-base); font-weight: 600; box-shadow: var(--v-e1), inset 0 0 0 1px color-mix(in oklab, var(--v-accent-ink) 12%, transparent); }
+  .v-page h3 { font-weight: 600; }
+  .v-page .v-label--accent { color: var(--v-accent-deep); }
+
+  /* ---- шапка -------------------------------------------------------------- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
+    padding: var(--v-3) var(--v-gutter); gap: var(--v-4);
+    background: linear-gradient(to bottom, var(--v-canvas-88), transparent);
+    transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out); }
+  .bar.is-scrolled { background: var(--v-canvas-88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-base); letter-spacing: -.01em; text-decoration: none;
+    display: inline-flex; align-items: center; gap: .5em; min-height: 44px; white-space: nowrap; }
+  .bar__mark i { width: 1.35em; height: 1.35em; border-radius: 50%; background: var(--v-accent); display: inline-grid; place-items: center; }
+  .bar__mark i::before { content: ""; width: .7em; height: .18em; background: var(--v-accent-ink); border-radius: 1px;
+    box-shadow: -.28em -.16em 0 -.02em var(--v-accent-ink), .28em -.16em 0 -.02em var(--v-accent-ink), -.28em .16em 0 -.02em var(--v-accent-ink), .28em .16em 0 -.02em var(--v-accent-ink); }
+  .bar__right { display: flex; align-items: center; gap: var(--v-4); }
+  .bar__tel { text-decoration: none; font-weight: 600; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
+  @media (max-width: 700px) {
+    .bar__tel { display: none; }
+    .bar .v-btn { padding: 0 1em; min-height: 44px; font-size: .95rem; }
+    .bar__right { gap: var(--v-2); }
+    .bar__mark { font-size: .95rem; }
+  }
+  /* узкий телефон: кнопка шапки целиком в экране (знак без кружка, на самых узких поля шапки 16 px) */
+  @media (max-width: 430px) { .bar { gap: var(--v-2); } .bar__mark { font-size: .8rem; } .bar__mark i { display: none; } .bar .v-btn { padding: 0 .7em; } }
+  @media (max-width: 380px) { .bar { padding-inline: 16px; } }
+  @media (max-width: 370px) { .bar__mark { font-size: .72rem; } }
+  @media (max-width: 860px) { .bar.is-scrolled { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); } }
+
+  /* ---- hero: групповая тренировка в светлом зале с зеркальной стеной ---------- */
+  .hero__back img { position: absolute; max-width: none; width: 108%; height: 108%; left: -4%; top: 3%; object-fit: cover; object-position: left top; }
+  .hero__col { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: linear-gradient(to right, rgb(244 243 241 / .94) 0%, rgb(244 243 241 / .6) 34%, transparent 54%); }
+  .hero__copy { bottom: clamp(4.5rem, 13vh, 9rem); max-width: min(48rem, 62vw); }
+  .hero__label { display: block; margin-bottom: var(--v-4); }
+  .hero__copy .v-display { font-size: clamp(2.2rem, 1.2rem + 3.2vw, 4rem); }
+  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 44ch; font-size: clamp(1.05rem, .95rem + .5vw, 1.35rem); }
+  .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  .hero__tel { text-decoration: none; color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .35em; }
+  .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+  .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); bottom: clamp(4.5rem, 13vh, 9rem); text-align: right; display: grid; gap: .25em; font-size: var(--v-t-sm); color: var(--v-ink);
+    padding: var(--v-4) var(--v-5); border-radius: var(--v-radius); background: color-mix(in oklab, var(--v-surface) 78%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: var(--v-e1); }
+  .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); letter-spacing: -.01em; }
+  @media (max-width: 860px) {
+    /* телефон: верх сцены – холст с текстом, фото занимает нижние 72 % и сшивается с холстом по белой стене */
+    .hero__back { inset: auto 0 0 0; height: 72%; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%); mask-image: linear-gradient(to bottom, transparent, #000 14%); }
+    .hero__back img { width: 100%; height: 100%; left: 0; top: 0; object-position: center bottom; }
+    .hero__col { background: linear-gradient(to bottom, var(--v-canvas) 0%, var(--v-canvas) 28%, transparent 46%); }
+    .v-page .hero__copy { top: 4.6rem; bottom: auto; max-width: none; }
+    .hero__copy .v-display { font-size: clamp(1.7rem, 1rem + 4.2vw, 2.4rem); }
+    .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-3); max-width: 36ch; }
+    .hero__label { margin-bottom: var(--v-3); }
+    .hero__cta { margin-top: var(--v-4); gap: var(--v-2) var(--v-5); }
+    .hero__note { display: none; }
+  }
+  @media (max-width: 600px) and (max-height: 700px) { .hero__back { height: 64%; } .hero__copy .v-lede { display: none; } }
+
+  /* ---- знакомо: строки боли, поворот, широкий кадр со шторкой ------------- */
+  .poka__head { display: grid; gap: var(--v-3); margin-bottom: var(--v-6); max-width: 52rem; }
+  .poka__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--v-9); align-items: start; margin-bottom: var(--v-7); }
+  .rows li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
+  .rows li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .rows h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -.01em; line-height: 1.2; }
+  .rows p { color: var(--v-ink-soft); max-width: 46ch; text-wrap: pretty; }
+  .turn { position: sticky; top: clamp(5rem, 12vh, 7rem); padding: var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e2), var(--v-edge); display: grid; gap: var(--v-3); }
+  .turn__text { font-size: var(--v-t-lg); line-height: 1.35; text-wrap: pretty; }
+  .turn__text b { font-weight: 600; }
+  .poka__fig { position: relative; aspect-ratio: 2.3 / 1; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2), var(--v-edge); }
+  .poka__fig img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+  .poka__fig figcaption { position: absolute; left: var(--v-5); bottom: var(--v-5); z-index: 1; font-size: var(--v-t-sm); color: var(--v-ink); max-width: 34ch;
+    padding: var(--v-3) var(--v-4); border-radius: calc(var(--v-radius) - 6px); background: color-mix(in oklab, var(--v-surface) 82%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  @media (max-width: 860px) {
+    .poka__grid { grid-template-columns: 1fr; gap: var(--v-6); margin-bottom: var(--v-7); }
+    .turn { position: static; padding: var(--v-5); }
+    .poka__fig { aspect-ratio: 4 / 3; }
+    .poka__fig img { object-position: 80% center; }
+    .poka__fig figcaption { left: var(--v-4); right: var(--v-4); bottom: var(--v-4); max-width: none; }
+  }
+
+  /* ---- как проходит первая: фото слева, шаги вдоль линии справа ------------ */
+  .first { display: grid; grid-template-columns: .7fr 1.3fr; gap: var(--v-9); align-items: start; }
+  .first__fig { position: sticky; top: clamp(5rem, 12vh, 7rem); aspect-ratio: 3 / 4; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2), var(--v-edge); }
+  .first__fig > div { position: absolute; inset: -8% 0; will-change: transform; }
+  .first__fig img { width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+  .first__fig figcaption { position: absolute; left: var(--v-4); right: var(--v-4); bottom: var(--v-4); z-index: 1; font-size: var(--v-t-sm); color: var(--v-ink);
+    padding: var(--v-3) var(--v-4); border-radius: calc(var(--v-radius) - 6px); background: color-mix(in oklab, var(--v-surface) 82%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  .first__copy { display: grid; gap: var(--v-5); }
+  .first__copy .v-lede { max-width: 46ch; }
+  .steps { display: grid; gap: 0; position: relative; margin-top: var(--v-3); }
+  .steps li { position: relative; display: grid; grid-template-columns: 2.6rem 1fr; gap: var(--v-4); padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); }
+  .steps li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .steps__n { width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--v-accent); color: var(--v-accent-ink);
+    font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-sm); box-shadow: var(--v-e1); }
+  .steps li:last-child .steps__n { background: var(--v-ink); color: var(--v-canvas); }
+  .steps h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -.01em; line-height: 1.2; text-wrap: balance; }
+  .steps p { color: var(--v-ink-soft); max-width: 50ch; text-wrap: pretty; margin-top: var(--v-1); }
+  .first__note { font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 56ch; }
+  .first__note b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 860px) {
+    .first { grid-template-columns: 1fr; gap: var(--v-6); }
+    .first__fig { position: relative; top: auto; aspect-ratio: 4 / 3; }
+    .first__fig img { object-position: center 88%; }
+    .steps li { grid-template-columns: 2.2rem 1fr; gap: var(--v-3); padding: var(--v-4) 0; }
+    .steps__n { width: 2.2rem; height: 2.2rem; }
+  }
+
+  /* ---- фирменный ход: карточки учеников переворачиваются «до → после» ------- */
+  .ba { --p: var(--v-p, 0); height: 100%; display: grid; grid-template-columns: .9fr 1.1fr; gap: var(--v-8); align-items: center;
+    padding: clamp(4.5rem, 11vh, 6.5rem) var(--v-gutter) clamp(1.5rem, 4vh, 3rem); }
+  .ba__copy { display: grid; gap: var(--v-4); max-width: 34rem; }
+  .ba__copy .v-display--md { font-size: clamp(1.8rem, 1.2rem + 2vw, 3rem); }
+  .ba__copy .v-body { max-width: 44ch; }
+  .ba__legend { display: flex; align-items: center; gap: var(--v-3); font-size: var(--v-t-sm); color: var(--v-ink-soft); margin-top: var(--v-2); }
+  .ba__legend i { width: 2.2rem; height: .3rem; border-radius: 999px; background: linear-gradient(to right, var(--v-hair-strong) 50%, var(--v-accent) 50%); }
+  .ba__cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--v-5); align-items: start; }
+  .card { perspective: 1400px; display: grid; gap: var(--v-3); }
+  .card__in { position: relative; aspect-ratio: 3 / 4; transform-style: preserve-3d; will-change: transform;
+    transform: rotateY(calc(180deg * var(--f))); }
+  .card:nth-child(1) .card__in { --f: clamp(0, (var(--p) - .12) / .2, 1); }
+  .card:nth-child(2) .card__in { --f: clamp(0, (var(--p) - .4) / .2, 1); }
+  .card:nth-child(3) .card__in { --f: clamp(0, (var(--p) - .68) / .2, 1); }
+  .card:nth-child(1) .card__state { --f: clamp(0, (var(--p) - .12) / .2, 1); }
+  .card:nth-child(2) .card__state { --f: clamp(0, (var(--p) - .4) / .2, 1); }
+  .card:nth-child(3) .card__state { --f: clamp(0, (var(--p) - .68) / .2, 1); }
+  .face { position: absolute; inset: 0; border-radius: var(--v-radius); overflow: hidden; -webkit-backface-visibility: hidden; backface-visibility: hidden;
+    background: var(--v-surface); box-shadow: var(--v-e2), var(--v-edge); display: grid; place-items: center; }
+  .face img { width: 100%; height: 100%; object-fit: cover; }
+  .face--post { transform: rotateY(180deg); background: var(--v-surface-tint); }
+  .face--post::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 3px var(--v-accent); pointer-events: none; }
+  .card__cap { display: grid; gap: .15em; font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .card__cap b { color: var(--v-ink); font-weight: 600; }
+  .card__state { position: relative; height: 1.4em; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xs); letter-spacing: .06em; text-transform: uppercase; }
+  .card__state span { position: absolute; left: 0; top: 0; }
+  .card__state span:first-child { opacity: clamp(0, 1 - 2 * var(--f), 1); }
+  .card__state span:last-child { opacity: clamp(0, 2 * var(--f) - 1, 1); color: var(--v-accent-deep); }
+  .ba__note { grid-column: 1 / -1; font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 62ch; }
+  @media (max-width: 860px) {
+    .ba { grid-template-columns: 1fr; grid-template-rows: auto auto auto; align-content: start; align-items: start; gap: var(--v-5); padding-top: 4.6rem; }
+    .ba__copy { gap: var(--v-2); }
+    .ba__copy .v-display--md { font-size: var(--v-t-xl); }
+    .ba__cards { gap: var(--v-3); }
+    .card { gap: var(--v-2); }
+    .face { border-radius: 12px; }
+    .face--post::after { box-shadow: inset 0 0 0 2px var(--v-accent); }
+    .card__cap { font-size: .95rem; }
+    .card__state { font-size: .95rem; }
+    .ba__note { font-size: .95rem; }
+  }
+  @media (max-width: 600px) and (max-height: 760px) { .ba__copy .v-body { display: none; } .ba__note { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .v-page .card__in, .v-page .card__state { --f: 1; } }
+
+  /* ---- форматы и цены: строки и карточка «что входит» с фото зала ----------- */
+  .prices { display: grid; grid-template-columns: 1.3fr .8fr; gap: var(--v-9); align-items: start; }
+  .plist li { display: grid; grid-template-columns: 1fr auto; gap: var(--v-1) var(--v-5); padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); align-items: baseline; }
+  .plist li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .plist .name { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -.01em; line-height: 1.2; }
+  .plist .note { grid-column: 1; font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 46ch; }
+  .plist .price { grid-column: 2; grid-row: 1 / span 2; align-self: start; font-weight: 600; font-size: var(--v-t-base); color: var(--v-accent-deep); white-space: nowrap; }
+  .plist li.is-trial .name { color: var(--v-accent-deep); }
+  .prices__incl { font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 62ch; }
+  .prices__incl b { color: var(--v-ink); font-weight: 600; }
+  .prices__aside { position: sticky; top: clamp(5rem, 12vh, 7rem); }
+  .incl { border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e2), var(--v-edge); overflow: hidden; display: grid; }
+  .incl__fig { position: relative; aspect-ratio: 16 / 10; }
+  .incl__fig img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+  .incl__fig figcaption { position: absolute; left: var(--v-4); bottom: var(--v-4); font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink);
+    padding: .4em .8em; border-radius: 999px; background: color-mix(in oklab, var(--v-surface) 85%, transparent); }
+  .incl__body { padding: var(--v-5) var(--v-6) var(--v-6); display: grid; gap: var(--v-3); }
+  .incl li { padding: var(--v-3) 0; border-top: 1px solid var(--v-hair); display: grid; gap: .2em; }
+  .incl li:last-child { padding-bottom: 0; }
+  .incl li b { font-weight: 600; }
+  .incl li span { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 860px) {
+    .prices { grid-template-columns: 1fr; gap: var(--v-7); }
+    .prices__aside { position: static; }
+    .incl__body { padding: var(--v-4) var(--v-5) var(--v-5); }
+    .plist .name { font-size: var(--v-t-base); font-weight: 600; }
+  }
+  @media (max-width: 520px) {
+    .plist li { grid-template-columns: 1fr; }
+    .plist .price { grid-column: 1; grid-row: auto; }
+  }
+
+  /* ---- тренер: портрет со шторкой, факты ------------------------------------ */
+  .tr { display: grid; grid-template-columns: .72fr 1.28fr; gap: var(--v-9); align-items: center; }
+  .tr__fig { position: relative; aspect-ratio: 3 / 4; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2), var(--v-edge); }
+  .tr__fig img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+  .tr__copy { display: grid; gap: var(--v-4); }
+  .tr__copy .v-lede { max-width: 44ch; }
+  .tr__name { font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3.2rem); }
+  .tr__facts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-4) var(--v-6); margin-top: var(--v-3); }
+  .tr__facts li { display: grid; gap: .2em; padding-top: var(--v-3); border-top: 1px solid var(--v-hair); }
+  .tr__facts b { font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; color: var(--v-ink-soft); font-weight: 600; }
+  .tr__facts span { text-wrap: pretty; }
+  .tr__for { display: grid; gap: var(--v-2); padding: var(--v-5); margin-top: var(--v-2); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1), var(--v-edge); }
+  .tr__for li { padding: .35em 0; border-top: 1px solid var(--v-hair); text-wrap: pretty; }
+  .tr__for li:first-of-type { border-top: 0; }
+  @media (max-width: 860px) {
+    .tr { grid-template-columns: 1fr; gap: var(--v-6); }
+    .tr__fig { aspect-ratio: 4 / 3; }
+    .tr__fig img { object-position: center 25%; }
+    .tr__facts { grid-template-columns: 1fr; gap: var(--v-3); }
+  }
+
+  /* ---- отзывы с Яндекс.Карт: одна крупная цитата и две малые --------------- */
+  .reviews__head { display: flex; flex-wrap: wrap; gap: var(--v-6); align-items: end; justify-content: space-between; margin-bottom: var(--v-7); }
+  .reviews__rating { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-3); font-size: var(--v-t-sm); }
+  .reviews__rating a { display: inline-flex; align-items: center; min-height: 44px; }
+  .reviews__num { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-2xl); line-height: 1; }
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent-deep) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .reviews__item--big .reviews__text { font-size: var(--v-t-lg); line-height: 1.4; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  .reviews__fact { flex-basis: 100%; font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } .reviews__head { margin-bottom: var(--v-5); } }
+
+  /* ---- финал: запись на пробную, двое отдыхают после тренировки -------------- */
+  .close { height: 100%; display: grid; grid-template-rows: 1fr auto; padding: clamp(5.5rem, 13vh, 8.5rem) var(--v-gutter) var(--v-6);
+    background: radial-gradient(60rem 40rem at calc(var(--v-mx, .5) * 100%) calc(var(--v-my, .5) * 100%), var(--v-accent-14), transparent 60%); }
+  .close__inner { align-self: center; display: grid; grid-template-columns: 1.2fr .8fr; gap: var(--v-9); align-items: center; padding-bottom: var(--v-7); }
+  .close__inner .v-display { margin-bottom: var(--v-5); }
+  .close__inner .v-lede { max-width: 44ch; }
+  .close__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  .close__tel { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; color: var(--v-ink); letter-spacing: -.01em; }
+  .close__hint { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 46ch; }
+  .close__meta { display: grid; grid-template-columns: 1fr 1fr; gap: var(--v-3) var(--v-6); color: var(--v-ink-soft); margin-top: var(--v-6); padding-top: var(--v-5); border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); }
+  .close__meta b { color: var(--v-ink); font-weight: 600; display: block; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; margin-bottom: .2em; }
+  .close__fig { position: relative; aspect-ratio: 3 / 4; max-height: 62svh; justify-self: end; width: min(100%, 24rem); border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2), var(--v-edge); transform: rotate(2deg); }
+  /* финал появляется по времени, а не от прокрутки: у pin 1.1 ход всего 0,1 экрана, реплика от --v-p выскакивала рывком (правка Евгения 19.09.2026) */
+  .v-page .close__copy[data-v-in] > * { transform: translateY(22px); transition-duration: .9s; }
+  .v-page .close__copy[data-v-in].v-on > * { transform: none; }
+  .v-page .close__fig[data-v-in][data-v-in-self] { transform: translateY(28px) rotate(2deg); transition-duration: 1.1s; transition-delay: .3s; }
+  .v-page .close__fig[data-v-in][data-v-in-self].v-on { transform: rotate(2deg); }
+  @media (prefers-reduced-motion: reduce) { .v-page .close__copy[data-v-in] > * { transform: none; } .v-page .close__fig[data-v-in][data-v-in-self] { opacity: 1; transform: rotate(2deg); transition: none; } }
+  .close__fig img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-4); padding: var(--v-5) 0 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
+  @media (max-width: 860px) {
+    .close { padding: clamp(4.5rem, 11vh, 6rem) var(--v-gutter) calc(var(--v-4) + env(safe-area-inset-bottom)); }
+    .close__inner { grid-template-columns: 1fr; gap: var(--v-5); padding-bottom: var(--v-5); }
+    .close__inner .v-display { font-size: var(--v-t-xl); margin-bottom: var(--v-3); }
+    .close__tel { font-size: var(--v-t-base); }
+    .close__fig { display: none; }
+    .close__meta { margin-top: var(--v-5); padding-top: var(--v-4); gap: var(--v-2) var(--v-4); }
+    .foot__more { display: none; }
+  }
+  @media (max-width: 600px) and (max-height: 760px) { .close__hint { display: none; } .close__meta { grid-template-columns: 1fr 1fr; } }
+
+  /* телефон: подписи и лейблы не мельче 15 px (в конце, чтобы перебить правила компонентов) */
+  @media (max-width: 860px) {
+    .hero__tel, .rows p, .turn__text, .poka__fig figcaption, .first__fig figcaption, .steps p, .first__note, .plist .note, .prices__incl,
+    .incl li span, .incl__fig figcaption, .tr__facts span, .tr__for li, .reviews__meta, .reviews__rating, .reviews__fact, .close__hint, .close__meta, .foot,
+    .v-page .v-label, .tr__facts b, .close__meta b, .ba__legend, .steps__n, .card__cap, .card__cap span { font-size: .95rem; }
+  }
+
+    .brand-dot { width:12px; height:12px; border-radius:50%; background:var(--v-accent); }
+    .hero__copy { max-width:min(49rem,62vw); }
+    .hero__back img { width:100%; left:0; }
+    .hero__copy .v-display { font-size:clamp(2rem,4.2vw,4.6rem); }
+    .hero__note { max-width:32vw; font-size:14px; }
+    .hero__col { background:linear-gradient(to right,color-mix(in srgb,var(--v-canvas) 96%,transparent),color-mix(in srgb,var(--v-canvas) 84%,transparent) 32%,transparent 75%); }
+    .film { position:relative; height:100%; overflow:hidden; padding:90px var(--v-gutter) 40px; }
+    .film__intro { position:absolute; left:var(--v-gutter); top:25%; width:30%; z-index:2; }
+    .film__intro p { color:var(--v-ink-soft); margin-top:24px; max-width:24ch; }
+    .film__frame { position:absolute; left:44%; right:var(--v-gutter); top:12%; bottom:10%; opacity:0; transform:translateY(25px); transition:transform .2s ease-out; display:grid; grid-template-rows:minmax(0,1fr) auto; gap:12px; }
+    .film__frame.is-active { opacity:1; transform:none; z-index:1; }
+    .film__frame img { height:100%; width:100%; object-fit:contain; }
+    .film__frame figcaption { text-align:center; font-size:15px; color:var(--v-ink-soft); }
+    .rent-calc { padding:24px; display:grid; gap:16px; scroll-margin-top:100px; }
+    .rent-calc label { font-weight:600; }
+    .rent-calc input { width:100%; min-height:52px; border:1px solid var(--v-hair-strong); border-radius:8px; background:var(--v-canvas); padding:10px 14px; font:inherit; color:var(--v-ink); }
+    .rent-calc input:focus-visible { outline:2px solid var(--v-accent); outline-offset:3px; }
+    .rent-total { display:grid; gap:6px; border-top:1px solid var(--v-hair); padding-top:16px; }
+    .rent-total output { font:600 1.8rem var(--v-font-display); color:var(--v-accent-deep); }
+    .rent-calc #rent-note,.rent-calc #rent-feedback { font-size:14px; line-height:1.5; color:var(--v-ink-soft); }
+    .rent-calc .v-btn { text-align:center; padding:14px; font-size:14px; }
+    .official-booking { font-size:14px; text-underline-offset:3px; }
+    .hero__cta a { scroll-margin-top:90px; }
+    @media(min-width:861px) and (max-height:800px) { .hero__copy { bottom:80px; } .hero__copy .v-display { font-size:clamp(2rem,4vw,3.8rem); } .hero__note { bottom:80px; } .close__meta { margin-top:20px; padding-top:16px; } .close__inner { padding-bottom:12px; } }
+    @media(max-width:860px) {
+      .hero__copy { max-width:none; }
+      .hero__copy .v-display { font-size:clamp(1.7rem,6.6vw,2.4rem); }
+      .hero__col { background:linear-gradient(to bottom,var(--v-canvas),color-mix(in srgb,var(--v-canvas) 94%,transparent) 30%,transparent 72%); }
+      .hero__back { height:76%; }
+      .hero__back img { object-position:center 65%; }
+      .hero__copy .v-lede { font-size:16px; max-width:34ch; }
+      .film { padding:76px var(--v-gutter) 24px; }
+      .film__intro { position:relative; left:auto; top:auto; width:auto; }
+      .film__intro .v-display { font-size:1.7rem; }
+      .film__intro br { display:none; }
+      .film__intro p { margin-top:12px; max-width:32ch; font-size:15px; }
+      .film__frame { top:30%; left:var(--v-gutter); right:var(--v-gutter); bottom:5%; }
+      .film__frame img { object-fit:contain; }
+      .close__meta { font-size:15px; }
+      .bar__mark { overflow:hidden; text-overflow:ellipsis; }
+    }
+    @media(prefers-reduced-motion:reduce) { .film__frame { transition:none; transform:none; } }
+  
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="bar"><a class="bar__mark" href="#top"><span class="brand-dot" aria-hidden="true"></span>10.11</a><nav class="bar__right" aria-label="Быстрые ссылки"><a class="bar__tel" href="#formaty">Форматы и цены</a><a class="v-btn" href="https://appevent.ru/w/1933" target="_blank" rel="noopener">Выбрать время</a></nav></header>
+
+  <main>
+
+    
+    <section id="top" data-v-act="pin" data-v-span="1.5" data-v-drift="#f4f3f1" aria-label="Фотостудия 10.11 в Тюмени"><div data-v-stage>
+    <div class="v-layer hero__back" data-v-parallax="-0.45"><picture><source media="(max-width:860px)" srcset="assets/hero-m.webp"><img src="assets/photo-1.webp" alt="Большой зал" fetchpriority="high"></picture></div>
+    <div class="hero__col" aria-hidden="true"></div>
+    <div class="hero__note" data-v-cue="0 0.9 0 0.1"><span>Три зала</span><span>4,5 на Яндекс.Картах · 15 отзывов</span></div>
+    <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.9 0 0.1"><span class="v-label hero__label">10.11 · фотостудия · Тюмень</span><h1 class="v-display v-display--xl" data-v-kinetic="lines">Фотостудия в Тюмени – три зала для ваших историй</h1><p class="v-lede">Большой зал, малый зал и циклорама, дневной и импульсный свет.</p><div class="hero__cta"><a class="v-btn" href="https://appevent.ru/w/1933" target="_blank" rel="noopener">Выбрать время</a><a class="hero__tel" href="#ucheniki">Посмотреть интерьеры</a></div></div>
+  </div></section>
+
+    
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#ffffff" id="poka" aria-label="Пространство студии"><div class="v-wrap">
+    <div class="poka__head" data-v-in><h2 class="v-display v-display--lg">Выберите пространство, в котором хочется остаться</h2></div>
+    <div class="poka__grid"><ul class="rows" data-v-in data-v-stagger="70"><li><h3>Три разных пространства</h3><p>В официальном ВК представлены большой зал, малый зал и зал с циклорамой.</p></li><li><h3>Два вида света</h3><p>В описании студии указаны дневной и импульсный свет.</p></li><li><h3>Подготовка к съемке</h3><p>Гримерная указана отдельной позицией прайса.</p></li></ul><div class="turn" data-v-in data-v-in-self><p class="turn__text">Сначала посмотрите интерьер. Потом выберите формат и время: <b>условия аренды и наличие свободного окна нужно подтвердить у студии.</b></p></div></div>
+    <figure class="poka__fig" data-v-reveal="left" data-v-reveal-at="0.22 0.45"><img class="" src="assets/photo-2.webp" alt="Малый зал" loading="lazy" decoding="async" ><figcaption>Малый зал</figcaption></figure>
+  </div></section>
+
+    
+    <section class="v-section" data-v-act="flow" data-v-drift="#f4f3f1" id="pervaya" aria-label="Как подготовиться к съемке"><div class="v-wrap first">
+    <figure class="first__fig" data-v-in data-v-in-self><div data-v-parallax="0.3"><img class="" src="assets/photo-3.webp" alt="Камин и сезонное оформление" loading="lazy" decoding="async" ></div><figcaption>Камин и сезонное оформление</figcaption></figure>
+    <div class="first__copy" data-v-in data-v-stagger="70"><h2 class="v-display v-display--lg">От идеи до съемки</h2><p class="v-lede">Несколько деталей, которые стоит обсудить до бронирования.</p><ol class="steps"><li><span class="steps__n">1</span><div><h3>Выберите формат</h3><p>Аренда со своим фотографом или съемка с фотографом студии, если такая услуга вам нужна.</p></div></li><li><span class="steps__n">2</span><div><h3>Посмотрите локации</h3><p>Оформление на фотографиях может меняться. Уточните, какая локация будет доступна в вашу дату.</p></div></li><li><span class="steps__n">3</span><div><h3>Согласуйте время</h3><p>Выбранные день и час не считаются бронью, пока студия не подтвердила запись.</p></div></li><li><span class="steps__n">4</span><div><h3>Уточните условия</h3><p>Стоимость, количество участников, оборудование и правила аренды – до оплаты.</p></div></li></ol></div>
+  </div></section>
+
+    
+    <section id="ucheniki" data-v-act="pin" data-v-span="2.6" data-v-drift="#ffffff" aria-label="Интерьеры студии"><div data-v-stage><div class="film">
+    <div class="film__intro"><h2 class="v-display v-display--md">Пространство<br>в деталях</h2><p>Настоящие фотографии 10.11 из официального ВК.</p></div>
+    <figure class="film__frame" data-film="0" style="--frame:0"><img class="" src="assets/photo-2.webp" alt="Малый зал" loading="lazy" decoding="async" ><figcaption>Малый зал</figcaption></figure><figure class="film__frame" data-film="1" style="--frame:1"><img class="" src="assets/photo-4.webp" alt="Детали большого зала" loading="lazy" decoding="async" ><figcaption>Детали большого зала</figcaption></figure><figure class="film__frame" data-film="2" style="--frame:2"><img class="" src="assets/photo-6.webp" alt="Зал Циклорама" loading="lazy" decoding="async" ><figcaption>Зал Циклорама</figcaption></figure>
+  </div></div></section>
+
+    
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f4f3f1" id="formaty" aria-label="Форматы и цены"><div class="v-wrap prices">
+    <div class="v-stack" data-v-in><h2 class="v-display v-display--lg">Формат и цена – до съемки</h2><ul class="plist"><li><span class="name">Большой зал</span><span class="note">55 минут · описание сообщества ВК</span><span class="price v-nums">3 000 ₽</span></li><li><span class="name">Зал Циклорама</span><span class="note">55 минут · описание сообщества ВК</span><span class="price v-nums">2 500 ₽</span></li><li><span class="name">Малый зал</span><span class="note">В описании ВК 2000 ₽ за 55 минут, в товаре 2500 ₽. Уточнить перед бронью.</span><span class="price v-nums">уточнить</span></li><li><span class="name">Гримерная</span><span class="note">По описанию сообщества · за час</span><span class="price v-nums">350 ₽</span></li></ul><p class="prices__incl">Цены из официального ВК, проверены 11.12.2026. По малому залу есть расхождение, поэтому цена не подставлена. Актуальный тариф и свободное время уточните перед бронированием.</p></div>
+    <aside class="prices__aside" data-v-in data-v-in-self><div class="incl"><figure class="incl__fig"><img class="" src="assets/photo-4.webp" alt="Детали большого зала" loading="lazy" decoding="async" ><figcaption>Детали большого зала</figcaption></figure><div class="incl__body"><h3>Выберите удобное время</h3><p>Свободные часы и актуальные условия – в официальной записи студии.</p><a class="v-btn" href="https://appevent.ru/w/1933" target="_blank" rel="noopener">Выбрать время</a><p class="v-soft">Не оплачивайте аренду без подтверждения условий.</p></div></div></aside>
+  </div></section>
+
+    
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#ffffff" id="trener" aria-label="Детали интерьера"><div class="v-wrap tr"><figure class="tr__fig" data-v-reveal="up" data-v-reveal-at="0.16 0.4"><img class="" src="assets/photo-5.webp" alt="Высокие окна" loading="lazy" decoding="async" ></figure><div class="tr__copy" data-v-in data-v-stagger="70"><h2 class="v-display v-display--lg">Свет, фактуры и простор</h2><p class="v-lede">Высокие окна. Фотография из официального сообщества студии.</p><ul class="tr__for"><li>Три зала</li><li>Дневной и импульсный свет</li><li>Гримерная</li></ul><p class="v-soft">Перед съемкой уточните актуальное оформление и состав оборудования.</p></div></div></section>
+
+    
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f4f3f1" id="otzyvy" aria-label="Отзывы с Яндекс.Карт"><div class="v-wrap reviews"><div class="reviews__head" data-v-in><h2 class="v-display v-display--md">Что пишут гости</h2><div class="reviews__rating"><span class="reviews__num">4,5</span><span>15 отзывов</span><a href="https://yandex.ru/maps/org/10_11_creative_platform/110687184664/" target="_blank" rel="noopener">Читать на Яндекс.Картах</a></div></div><ul class="reviews__list" data-v-in><li class="reviews__item reviews__item--big"><p class="reviews__text">Просторная студия, хорошо организованны гримерные места, большая циклорама и окна👍 В идеале добавить больше светового оборудования для творческих экспериментов фотографов, но это не критично</p><p class="reviews__meta"><b>Анна Попова</b> · 27 февраля 2024</p></li><li class="reviews__item "><p class="reviews__text">Была в студии в качестве модели, циклорама отличный зал, можно настроить любой свет, огромные окна, сотрудники вежливые и приветливые, очень понравилось!</p><p class="reviews__meta"><b>Олеся Фри</b> · 3 марта 2025</p></li><li class="reviews__item "><p class="reviews__text">Отличная фотостудия хороший свет как дневной так и импульсный. Снимала на циклораме,не один раз картинка просто замечательная. Гримерки стильные и комфортные, места достаточно.</p><p class="reviews__meta"><b>Любовь Осипенко</b> · 19 декабря 2023</p></li></ul></div></section>
+
+    
+    <section data-v-act="pin" data-v-span="1.15" data-v-drift="#ffffff" id="zapis" aria-label="Запись в фотостудию"><div data-v-stage><div class="close"><div class="close__inner"><div class="close__copy" data-v-in data-v-stagger="90"><h2 class="v-display v-display--lg">Ваша история начинается здесь</h2><p class="v-lede">Посмотрите условия, выберите время и подтвердите запись у студии.</p><div class="close__cta"><a class="v-btn" href="https://appevent.ru/w/1933" target="_blank" rel="noopener">Выбрать время</a><a class="hero__tel" href="https://vk.ru/studio1011" target="_blank" rel="noopener">Сообщество ВК</a></div><div class="close__meta"><span><b>Адрес</b>Тюмень, Пароходская улица, 1</span><span><b>Контакт студии</b>+7 (912) 921-10-11</span><span><b>Отзывы</b><a href="https://yandex.ru/maps/org/10_11_creative_platform/110687184664/" target="_blank" rel="noopener">4,5 на Яндекс.Картах</a></span><span><b>Запись</b>Подтверждается студией</span></div></div><figure class="close__fig" data-v-in data-v-in-self><img class="" src="assets/photo-6.webp" alt="Зал Циклорама" loading="lazy" decoding="async" ></figure></div><footer class="foot"><span>10.11 Creative Platform · Тюмень</span><span>Демонстрационный сайт · фотографии студии</span></footer></div></div></section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script><script src="cinema.js"></script></body>
+</html>
